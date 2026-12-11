@@ -9,38 +9,38 @@ If you want to view the source, please visit the GitHub repository of this plugi
 */`;
 
 export default defineConfig({
-  input: "src/main.ts",
+    input: "src/main.ts",
 
-  external: [
-    "obsidian",
-    "electron",
+    external: [
+        "obsidian",
+        "electron",
 
-    "@codemirror/autocomplete",
-    "@codemirror/collab",
-    "@codemirror/commands",
-    "@codemirror/language",
-    "@codemirror/lint",
-    "@codemirror/search",
-    "@codemirror/state",
-    "@codemirror/view",
+        "@codemirror/autocomplete",
+        "@codemirror/collab",
+        "@codemirror/commands",
+        "@codemirror/language",
+        "@codemirror/lint",
+        "@codemirror/search",
+        "@codemirror/state",
+        "@codemirror/view",
 
-    "@lezer/common",
-    "@lezer/highlight",
-    "@lezer/lr",
+        "@lezer/common",
+        "@lezer/highlight",
+        "@lezer/lr",
 
-    ...builtinModules,
-  ],
+        ...builtinModules,
+    ],
 
-  output: {
-    file: "main.js",
-    format: "cjs",
-    sourcemap: prod ? false : "inline",
-    banner,
-  },
+    output: {
+        file: "main.js",
+        format: "cjs",
+        sourcemap: prod ? false : "inline",
+        banner,
+    },
 
-  target: "es2021",
+    target: "es2021",
 
-  treeshake: true,
+    treeshake: true,
 
-  minify: prod,
+    minify: prod,
 });

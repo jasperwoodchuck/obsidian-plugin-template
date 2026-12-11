@@ -119,3 +119,4 @@ dist
 main.js
 styles.css
 *.css.*
+data.json
